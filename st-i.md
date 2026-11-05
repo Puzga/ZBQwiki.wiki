@@ -1,1 +1,0 @@
-# [Go to the real page](dict-special-main)
